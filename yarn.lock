@@ -4486,9 +4486,9 @@ mobx@2.5.1, mobx@^2.3.4:
   version "2.5.1"
   resolved "https://registry.yarnpkg.com/mobx/-/mobx-2.5.1.tgz#19af156c551f0add1cc7d7ffd10aa4f41c0f5c0a"
 
-mobx@^3.0.1:
-  version "3.0.1"
-  resolved "https://registry.yarnpkg.com/mobx/-/mobx-3.0.1.tgz#b1273871efee368010e2f1e027cde97eed879700"
+mobx@^3.6.2:
+  version "3.6.2"
+  resolved "https://registry.yarnpkg.com/mobx/-/mobx-3.6.2.tgz#fb9f5ff5090539a1ad54e75dc4c098b602693320"
 
 ms@0.7.1:
   version "0.7.1"
